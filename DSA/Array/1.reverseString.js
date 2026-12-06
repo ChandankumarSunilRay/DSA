@@ -6,5 +6,26 @@
 
 let reverseString = function (s) {
 
+// here we have two pointers
+  let left = 0;
+  let right = s.length - 1;
 
+  while (left < right) {
+    // Swap elements
+    let temp = s[left];
+    s[left] = s[right];
+    s[right] = temp;
+
+    // Move pointers
+    left++;
+    right--;
+  }
 };
+
+
+let arr = ["h", "e", "l", "l", "o"];
+reverseString(arr);
+console.log(arr);
+
+
+// we could also have used .reverse()
